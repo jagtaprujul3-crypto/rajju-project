@@ -1,0 +1,177 @@
+/* ==========================================================================
+   Pixel Study Mascot (Tama-Cat Mochi) — Retro Desktop Study Companion
+   ========================================================================== */
+
+.mascot-container {
+  position: fixed;
+  bottom: 14px;
+  left: 18px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  user-select: none;
+  pointer-events: auto;
+}
+
+/* Minimized Badge */
+.mascot-minimized-pill {
+  background: var(--color-surface, #C0C0C0);
+  border: 2px outset #FFFFFF;
+  padding: 4px 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-arcade);
+  font-size: 10px;
+  color: #000000;
+  cursor: pointer;
+  box-shadow: 2px 2px 0px #000000;
+}
+
+.mascot-minimized-pill:hover {
+  background: var(--color-surface-hover, #D4D0C8);
+}
+
+/* Comic Speech Bubble */
+.mascot-speech-bubble {
+  position: relative;
+  background: #FFFCE8;
+  border: 2px solid #000000;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  max-width: 220px;
+  box-shadow: 2px 2px 0px #000000;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  line-height: 1.35;
+  color: #000000;
+  animation: mascot-bubble-pop 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.mascot-speech-bubble::after {
+  content: '';
+  position: absolute;
+  bottom: -7px;
+  left: 24px;
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 7px solid #FFFCE8;
+}
+
+.mascot-speech-bubble::before {
+  content: '';
+  position: absolute;
+  bottom: -9px;
+  left: 23px;
+  width: 0;
+  height: 0;
+  border-left: 7px solid transparent;
+  border-right: 7px solid transparent;
+  border-top: 9px solid #000000;
+}
+
+.mascot-bubble-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+  font-family: var(--font-arcade);
+  font-size: 8px;
+  color: #551A8B;
+  border-bottom: 1px dashed #A0A0A0;
+  padding-bottom: 2px;
+}
+
+.mascot-bubble-close {
+  background: none;
+  border: none;
+  font-size: 10px;
+  color: #808080;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.mascot-bubble-close:hover {
+  color: #FF0000;
+}
+
+.mascot-bubble-text {
+  font-weight: 500;
+}
+
+/* Mascot Interactive Frame */
+.mascot-character-box {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.mascot-avatar-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  position: relative;
+  outline: none;
+}
+
+.mascot-avatar-btn:hover {
+  transform: scale(1.05);
+  transition: transform 0.1s ease;
+}
+
+.mascot-avatar-btn:active {
+  transform: scale(0.95);
+}
+
+/* Pixel Cat Graphics */
+.pixel-cat-svg {
+  filter: drop-shadow(2px 2px 0px rgba(0, 0, 0, 0.3));
+}
+
+/* Floating particles */
+.mascot-particles {
+  position: absolute;
+  top: -12px;
+  right: -6px;
+  font-size: 14px;
+  pointer-events: none;
+  animation: mascot-float 1.4s ease-in-out infinite alternate;
+}
+
+@keyframes mascot-float {
+  0% { transform: translateY(0px) scale(0.9); opacity: 0.7; }
+  100% { transform: translateY(-8px) scale(1.1); opacity: 1; }
+}
+
+@keyframes mascot-bubble-pop {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* Quick Mascot Actions Pill */
+.mascot-actions-pill {
+  display: flex;
+  gap: 3px;
+  background: var(--color-surface, #C0C0C0);
+  border: 1px outset #FFFFFF;
+  padding: 2px 4px;
+  box-shadow: 1px 1px 0px #000000;
+}
+
+.mascot-action-btn {
+  background: #E0E0E0;
+  border: 1px outset #FFFFFF;
+  font-family: var(--font-arcade);
+  font-size: 7px;
+  padding: 2px 4px;
+  cursor: pointer;
+  color: #000000;
+}
+
+.mascot-action-btn:active {
+  border-style: inset;
+}

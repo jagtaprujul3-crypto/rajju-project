@@ -1,0 +1,296 @@
+/* ==========================================================================
+   Retro Academic Diploma / Certificate Modal — Windows 98 Style
+   ========================================================================== */
+
+.cert-modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 16px;
+  backdrop-filter: blur(2px);
+}
+
+.cert-window {
+  width: 100%;
+  max-width: 680px;
+  background: #C0C0C0;
+  border: 3px outset #FFFFFF;
+  box-shadow: 6px 6px 0px #000000;
+  font-family: var(--font-sans);
+  display: flex;
+  flex-direction: column;
+  max-height: 94vh;
+  overflow: hidden;
+}
+
+.cert-window-titlebar {
+  background: linear-gradient(90deg, #000080 0%, #1084D0 100%);
+  color: #FFFFFF;
+  padding: 4px 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-sans);
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.cert-titlebar-btn {
+  background: #C0C0C0;
+  border: 1px outset #FFFFFF;
+  color: #000000;
+  font-weight: bold;
+  font-size: 11px;
+  width: 18px;
+  height: 18px;
+  line-height: 14px;
+  text-align: center;
+  padding: 0;
+  cursor: pointer;
+}
+
+.cert-titlebar-btn:active {
+  border-style: inset;
+}
+
+.cert-window-body {
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Certificate Customization Toolbar */
+.cert-toolbar {
+  background: #DFDFDF;
+  border: 2px inset #808080;
+  padding: 10px 14px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.cert-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cert-field-label {
+  font-family: var(--font-arcade);
+  font-size: 9px;
+  color: #000080;
+}
+
+.cert-input,
+.cert-select {
+  background: #FFFFFF;
+  border: 2px inset #808080;
+  padding: 4px 8px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  color: #000000;
+  outline: none;
+}
+
+/* The Printed Certificate Parchment Sheet */
+.cert-sheet {
+  background: #FDFBF7;
+  border: 4px double #2B1D0C;
+  padding: 24px 28px;
+  position: relative;
+  color: #1A1A1A;
+  box-shadow: inset 0 0 20px rgba(180, 140, 80, 0.15);
+  font-family: 'Times New Roman', Times, serif;
+  text-align: center;
+}
+
+/* Ornate Corner Accents */
+.cert-corner-tl,
+.cert-corner-tr,
+.cert-corner-bl,
+.cert-corner-br {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border-color: #5D3A1A;
+  border-style: solid;
+  pointer-events: none;
+}
+
+.cert-corner-tl { top: 6px; left: 6px; border-width: 3px 0 0 3px; }
+.cert-corner-tr { top: 6px; right: 6px; border-width: 3px 3px 0 0; }
+.cert-corner-bl { bottom: 6px; left: 6px; border-width: 0 0 3px 3px; }
+.cert-corner-br { bottom: 6px; right: 6px; border-width: 0 3px 3px 0; }
+
+.cert-header-icon {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.cert-academy-title {
+  font-family: 'Times New Roman', serif;
+  font-size: 17px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #4A2E12;
+  font-weight: bold;
+}
+
+.cert-academy-subtitle {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #704824;
+  margin-bottom: 12px;
+  font-style: italic;
+}
+
+.cert-ornament-divider {
+  font-size: 12px;
+  color: #A07844;
+  margin: 6px 0;
+}
+
+.cert-award-declaration {
+  font-family: 'Georgia', serif;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #555555;
+  margin-bottom: 8px;
+}
+
+.cert-recipient-name {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-size: 26px;
+  font-weight: bold;
+  color: #000080;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  margin: 8px 0 14px 0;
+  letter-spacing: 1px;
+}
+
+.cert-body-text {
+  font-family: 'Georgia', serif;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #222222;
+  max-width: 520px;
+  margin: 0 auto 12px auto;
+}
+
+.cert-honor-title {
+  font-size: 15px;
+  font-weight: bold;
+  color: #7A2800;
+  font-style: italic;
+  margin-bottom: 16px;
+}
+
+/* Certificate Footer: Seal & Signatures */
+.cert-footer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: 20px;
+  padding: 0 12px;
+}
+
+.cert-signature-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 140px;
+}
+
+.cert-signature-line {
+  font-family: 'Brush Script MT', cursive, serif;
+  font-size: 18px;
+  color: #000080;
+  border-bottom: 1px solid #333333;
+  width: 100%;
+  padding-bottom: 2px;
+  margin-bottom: 3px;
+}
+
+.cert-signature-title {
+  font-size: 9px;
+  color: #555555;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Gold Embossed Seal */
+.cert-seal {
+  width: 68px;
+  height: 68px;
+  filter: drop-shadow(1px 2px 3px rgba(0,0,0,0.25));
+}
+
+/* Certificate Action Buttons */
+.cert-actions-bar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  background: #C0C0C0;
+  border-top: 2px groove #FFFFFF;
+  padding-top: 12px;
+}
+
+/* Print Stylesheet for Flawless Physical Printing & PDF Export */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .cert-modal-backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .cert-window {
+    box-shadow: none;
+    border: none;
+    background: none;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .cert-window-titlebar,
+  .cert-toolbar,
+  .cert-actions-bar {
+    display: none !important;
+  }
+
+  .cert-sheet,
+  .cert-sheet * {
+    visibility: visible;
+  }
+
+  .cert-sheet {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    right: 20px;
+    margin: 0 auto;
+    width: 90%;
+    border: 6px double #000000;
+    box-shadow: none;
+    background: #FFFFFF !important;
+  }
+}

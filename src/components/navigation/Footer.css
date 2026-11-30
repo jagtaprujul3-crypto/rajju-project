@@ -1,0 +1,253 @@
+/* ==========================================================================
+   Retro Web 1.0 Footer Styles — GeoCities & Vintage Internet Atmosphere
+   ========================================================================== */
+
+.footer-root {
+  background-color: #C0C0C0;
+  border-top: 2px solid #FFFFFF;
+  border-bottom: 2px solid #000000;
+  padding: var(--space-6) 0 var(--space-4);
+  margin-top: auto;
+  color: #000000;
+  box-shadow: inset 1px 1px #DFDFDF, inset -1px -1px #808080;
+  font-family: 'Tahoma', 'Verdana', sans-serif;
+}
+
+/* ---------------------------------------------------------------------------
+   Marquee Ticker
+   --------------------------------------------------------------------------- */
+.footer-marquee-wrap {
+  background: #000000;
+  color: #FFFF00;
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-right: 2px solid #FFFFFF;
+  border-bottom: 2px solid #FFFFFF;
+  padding: 4px 10px;
+  margin-bottom: var(--space-4);
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.footer-marquee-content {
+  display: inline-block;
+  font-family: var(--font-pixel);
+  font-size: 8px;
+  letter-spacing: 0.1em;
+  animation: retroMarquee 25s linear infinite;
+}
+
+@keyframes retroMarquee {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* ---------------------------------------------------------------------------
+   Webring Banner Box
+   --------------------------------------------------------------------------- */
+.retro-webring-box {
+  background: #DFDFDF;
+  border: 2px dashed #000080;
+  padding: 6px 12px;
+  text-align: center;
+  margin-bottom: var(--space-6);
+}
+
+.webring-title {
+  font-family: 'Georgia', serif;
+  font-weight: bold;
+  font-size: 12px;
+  color: #000080;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.webring-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.webring-link {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: #0000EE;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.webring-link:hover {
+  color: #FF0000;
+}
+
+/* ---------------------------------------------------------------------------
+   Footer Content Grid
+   --------------------------------------------------------------------------- */
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.4fr 1.2fr;
+  gap: var(--space-6);
+  margin-bottom: var(--space-6);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid #808080;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.footer-brand-title {
+  font-family: 'Verdana', sans-serif;
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: #000080;
+}
+
+.footer-description {
+  font-size: 0.82rem;
+  color: #333333;
+  line-height: 1.5;
+  margin-bottom: var(--space-3);
+}
+
+.footer-integrity-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: bold;
+  color: #000080;
+  background-color: #FFFFFF;
+  border-top: 1px solid #808080;
+  border-left: 1px solid #808080;
+  border-right: 1px solid #FFFFFF;
+  border-bottom: 1px solid #FFFFFF;
+  padding: 3px 8px;
+}
+
+.footer-heading {
+  font-family: 'Tahoma', sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  color: #000080;
+  letter-spacing: 0.05em;
+  margin-bottom: var(--space-2);
+  border-bottom: 1px solid #808080;
+  padding-bottom: 2px;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer-link {
+  font-size: 11px;
+  color: #0000EE;
+  text-decoration: underline;
+}
+
+.footer-link:hover {
+  color: #FF0000;
+}
+
+.footer-link-static {
+  font-size: 11px;
+  color: #222222;
+  font-family: var(--font-mono);
+}
+
+/* ---------------------------------------------------------------------------
+   88x31 Vintage Web Badges
+   --------------------------------------------------------------------------- */
+.badges-88-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 88px);
+  gap: 6px;
+}
+
+.badge-88 {
+  width: 88px;
+  height: 31px;
+  border: 1px solid #000000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-pixel);
+  font-size: 6px;
+  line-height: 1.1;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+  box-shadow: 1px 1px 0px #000000;
+}
+
+.badge-netscape {
+  background: #000080;
+  color: #00FF66;
+}
+
+.badge-ie {
+  background: #006699;
+  color: #FFFFFF;
+}
+
+.badge-notepad {
+  background: #FFFFFF;
+  color: #000080;
+  border: 1px solid #000080;
+}
+
+.badge-html {
+  background: #800000;
+  color: #FFFF00;
+}
+
+/* ---------------------------------------------------------------------------
+   Footer Bottom Status Bar
+   --------------------------------------------------------------------------- */
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #444444;
+}
+
+.footer-legal {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+}
+
+.footer-legal-item {
+  color: #0000EE;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

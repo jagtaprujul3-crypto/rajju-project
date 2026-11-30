@@ -1,0 +1,357 @@
+:root {
+  /* ==========================================================================
+     StudyHUB 2000 — Authentic Crunchy Retro Web Design System
+     Late 90s / Early 2000s Web • Windows 98 Chrome • GeoCities Nostalgia
+     Classic Bevels • Tiled Desktop • Vintage Hyperlinks • Pixel Precision
+     ========================================================================== */
+
+  /* Classic Windows 95/98 & Retro Desktop Foundations */
+  --color-bg: #008080;                  /* Quintessential Windows 98 Desktop Teal */
+  --color-bg-subtle: #006666;           /* Deeper Desktop Teal */
+  --color-surface: #C0C0C0;             /* Authentic 3D Button/Window Face Gray */
+  --color-surface-card: #C0C0C0;        /* Beveled Window Chrome */
+  --color-surface-hover: #D4D0C8;       /* Hover Highlight Gray */
+  --color-surface-active: #A0A0A0;      /* Pressed Active Gray */
+  --color-surface-sunken: #FFFFFF;      /* Inset Notepad / Document White */
+  --color-paper-warm: #F4EBD0;          /* Aged Paper / Sticky Note Cream */
+  --color-paper-white: #FFFFFF;
+  --color-paper-subtle: #D8CBAA;        /* Aged Manila Folder */
+  --color-paper-card: #C0C0C0;
+
+  /* Classic 3D Window Bevel Colors */
+  --color-win-light: #FFFFFF;           /* Top/Left Highlight */
+  --color-win-midlight: #DFDFDF;        /* Inner Top/Left */
+  --color-win-gray: #C0C0C0;            /* Face / Background */
+  --color-win-dark: #808080;            /* Inner Bottom/Right Shadow */
+  --color-win-black: #000000;           /* Outer Bottom/Right Shadow */
+  
+  /* Classic Window 98 Title Bars */
+  --color-win-navy: #000080;            /* Active Titlebar Navy Blue */
+  --color-win-navy-grad-end: #1084D0;   /* Windows 98 Gradient Titlebar Cyan */
+  --color-win-inactive: #808080;        /* Inactive Titlebar Gray */
+
+  /* Text & Ink Colors (High Contrast, Highly Readable) */
+  --color-ink: #000000;                 /* Deepest True Black */
+  --color-ink-dark: #171717;            /* CRT Black */
+  --color-ink-light: #222222;           /* Body Charcoal */
+  --color-ink-muted: #555555;           /* Dimmed Metadata */
+  --color-border: #808080;              /* Bevel Dark Line */
+  --color-border-subtle: #C0C0C0;
+  --color-border-hover: #000000;
+  --color-border-focus: #000080;        /* Dotted Focus Box */
+  --color-border-glow: #000080;
+
+  /* Retro Web 1.0 Hyperlinks & Accents */
+  --color-link-blue: #0000EE;           /* Definitive 90s Hyperlink Blue */
+  --color-link-visited: #551A8B;        /* Classic Visited Purple */
+  --color-link-hover: #FF0000;          /* Classic Red Hover */
+  --color-terminal-green: #39FF14;      /* Monospaced CRT Terminal Green */
+  --color-pixel-yellow: #FFFF00;        /* Warning / Highlight Yellow */
+  --color-muted-burgundy: #762F35;      /* Aged Burgundy */
+
+  /* Neon / Accent Backward-Compatibility Palette */
+  --color-neon-cyan: #0000EE;
+  --color-neon-pink: #D80064;
+  --color-neon-green: #008000;
+  --color-neon-yellow: #D88900;
+  --color-neon-purple: #551A8B;
+  --color-neon-orange: #CC5500;
+  --color-neon-blue: #000080;
+
+  /* Doodle & Highlighter Backward Compatibility */
+  --color-doodle-yellow: #FFFF99;
+  --color-doodle-yellow-light: #FFFFAA;
+  --color-doodle-coral: #FFB3BA;
+  --color-doodle-coral-light: #FFDFBA;
+  --color-doodle-mint: #BAFFC9;
+  --color-doodle-mint-light: #BAE1FF;
+  --color-doodle-cyan: #BAE1FF;
+  --color-doodle-cyan-light: #E0E7FF;
+  --color-doodle-purple: #E8D5FF;
+  --color-doodle-purple-light: #F3E8FF;
+  --color-doodle-pink: #FFD1DC;
+  --color-doodle-pink-light: #FFE4E6;
+  --color-doodle-orange: #FFDFBA;
+  --color-doodle-orange-light: #FEF3C7;
+
+  --color-highlighter-yellow: #FFFF80;
+  --color-highlighter-yellow-light: #FFFFAA;
+  --color-highlighter-coral: #FFA07A;
+  --color-highlighter-coral-light: #FFDFBA;
+  --color-highlighter-mint: #98FB98;
+  --color-highlighter-mint-light: #BAFFC9;
+  --color-highlighter-cyan: #A0E6FF;
+  --color-highlighter-cyan-light: #BAE1FF;
+  --color-highlighter-purple: #DDA0DD;
+  --color-highlighter-purple-light: #E8D5FF;
+
+  /* Sticky / Desktop Windows */
+  --color-sticky-yellow: #FFFFCC;
+  --color-sticky-blue: #D0E0FF;
+  --color-sticky-pink: #FFDDEE;
+  --color-sticky-green: #D8F8D8;
+  --color-sticky-orange: #FFE5CC;
+  --color-washi-tape: rgba(0, 0, 128, 0.4);
+
+  /* Status Colors */
+  --color-emerald-50: #E6F8EE;
+  --color-emerald-100: #C2F0D5;
+  --color-emerald-500: #008000;
+  --color-emerald-600: #006800;
+  --color-emerald-700: #005000;
+
+  --color-amber-50: #FFF9E6;
+  --color-amber-100: #FFF0BA;
+  --color-amber-200: #FFE280;
+  --color-amber-500: #D88900;
+  --color-amber-600: #B87200;
+  --color-amber-700: #995B00;
+  --color-amber-800: #7A4500;
+
+  --color-rose-50: #FFEAEB;
+  --color-rose-100: #FFC2C6;
+  --color-rose-600: #CC0000;
+
+  --color-sky-50: #EBF5FF;
+  --color-sky-100: #C7E2FE;
+  --color-sky-600: #0000EE;
+  --color-blue-600: #000080;
+
+  --color-violet-50: #F3E8FF;
+  --color-violet-100: #E9D5FF;
+  --color-violet-200: #D8B4FE;
+  --color-violet-300: #C084FC;
+  --color-violet-400: #A855F7;
+  --color-violet-500: #551A8B;
+  --color-violet-600: #441470;
+  --color-violet-700: #330F55;
+  --color-violet-800: #220A39;
+  --color-violet-900: #11051D;
+
+  --color-navy-950: #000040;
+  --color-navy-900: #000080;
+  --color-navy-850: #001090;
+  --color-navy-800: #0020A0;
+  --color-navy-700: #1040B0;
+  --color-navy-600: #1060C0;
+  --color-navy-500: #1084D0;
+
+  /* Typography Colors */
+  --color-text-primary: #000000;        /* Classic Solid Black */
+  --color-text-secondary: #222222;      /* Off-Black Charcoal */
+  --color-text-muted: #555555;          /* Vintage Gray Muted */
+  --color-text-inverse: #FFFFFF;        /* White on Navy Titlebars */
+  --color-text-accent: #0000EE;         /* Hyperlink Blue */
+
+  /* Vintage Web Gradients */
+  --gradient-navy: linear-gradient(90deg, #000080 0%, #1084D0 100%);
+  --gradient-titlebar: linear-gradient(90deg, #000080 0%, #1084D0 100%);
+  --gradient-inactive: linear-gradient(90deg, #808080 0%, #B0B0B0 100%);
+  --gradient-accent: linear-gradient(135deg, #000080 0%, #008080 100%);
+  --gradient-arcade: linear-gradient(90deg, #000080 0%, #1084D0 100%);
+  --gradient-cyber: linear-gradient(90deg, #000080 0%, #1084D0 100%);
+  --gradient-hero: linear-gradient(180deg, #C0C0C0 0%, #DFDFDF 100%);
+  --gradient-card: linear-gradient(180deg, #DFDFDF 0%, #C0C0C0 100%);
+  --gradient-glow: none;
+  --gradient-pink-glow: none;
+
+  /* Retro Web Typography Scale */
+  --font-retro: 'VT323', 'Courier New', monospace;
+  --font-arcade: 'Press Start 2P', 'VT323', monospace;
+  --font-pixel: 'Press Start 2P', monospace;
+  --font-display: 'Georgia', 'Times New Roman', 'Verdana', serif;
+  --font-heading: 'Verdana', 'Tahoma', 'Trebuchet MS', sans-serif;
+  --font-doodle: 'Verdana', 'Tahoma', sans-serif;
+  --font-hand: 'Courier New', 'Courier Prime', monospace;
+  --font-handwritten: 'Courier New', monospace;
+  --font-body: 'Verdana', 'Tahoma', 'Times New Roman', sans-serif;
+  --font-sans: 'Verdana', 'Tahoma', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'Courier New', 'Courier Prime', 'Share Tech Mono', monospace;
+  --font-code: 'Courier New', 'Courier Prime', monospace;
+
+  /* Typography Font Scales (Compact, Dense, Crunchy) */
+  --font-size-xs: 0.72rem;    /* 11px */
+  --font-size-sm: 0.8125rem;  /* 13px */
+  --font-size-md: 0.875rem;   /* 14px */
+  --font-size-base: 0.875rem; /* 14px */
+  --font-size-lg: 1rem;       /* 16px */
+  --font-size-xl: 1.125rem;   /* 18px */
+  --font-size-2xl: 1.35rem;   /* 21px */
+  --font-size-3xl: 1.65rem;   /* 26px */
+  --font-size-4xl: 2rem;      /* 32px */
+  --font-size-5xl: 2.5rem;    /* 40px */
+  --font-size-6xl: 3rem;      /* 48px */
+
+  /* Spacing Scale (Dense, Compact, Crunchy) */
+  --space-1: 0.2rem;
+  --space-2: 0.4rem;
+  --space-3: 0.6rem;
+  --space-4: 0.8rem;
+  --space-5: 1rem;
+  --space-6: 1.25rem;
+  --space-8: 1.5rem;
+  --space-10: 2rem;
+  --space-12: 2.5rem;
+  --space-16: 3rem;
+  --space-20: 3.5rem;
+  --space-24: 4rem;
+
+  /* Authentic Square Corners (No Soft Rounded Curves in 90s Web!) */
+  --radius-xs: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --radius-2xl: 0px;
+  --radius-3xl: 0px;
+  --radius-full: 0px;
+  --radius-doodle: 0px;
+  --radius-doodle-alt: 0px;
+  --radius-doodle-badge: 0px;
+
+  /* Authentic 3D Inset & Outset Bevels */
+  --bevel-btn: 2px outset #FFFFFF;
+  --bevel-btn-active: 2px inset #000000;
+  --bevel-window: 2px solid;
+  --bevel-sunken: 2px inset #808080;
+
+  /* Hard Edged Drop Shadows */
+  --shadow-xs: 1px 1px 0px #000000;
+  --shadow-sm: 2px 2px 0px #000000;
+  --shadow-md: 3px 3px 0px #000000;
+  --shadow-lg: 4px 4px 0px #000000;
+  --shadow-xl: 6px 6px 0px #000000;
+  --shadow-doodle: 2px 2px 0px #000000;
+  --shadow-arcade: 2px 2px 0px #000000;
+
+  --shadow-neon-cyan: none;
+  --shadow-neon-pink: none;
+  --shadow-neon-green: none;
+  --shadow-neon-yellow: none;
+  --shadow-inner: inset 1px 1px 0px #808080;
+
+  /* Snappy, Instant Transitions (No Overdone Floaty Animations) */
+  --transition-fast: 0ms;
+  --transition-normal: 50ms steps(2, start);
+  --transition-bouncy: 50ms steps(2, start);
+
+  /* Layout Max Widths */
+  --layout-max-width: 1180px;
+  --layout-ultrawide-width: 1280px;
+  --layout-content-width: 1040px;
+  --layout-narrow-width: 760px;
+  --header-height: 86px;
+  --header-height-compact: 72px;
+  --sidebar-width: 250px;
+  --sidebar-collapsed-width: 70px;
+
+  /* Z-Index Layers */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-fixed: 300;
+  --z-modal-backdrop: 400;
+  --z-modal: 500;
+  --z-tooltip: 600;
+}
+
+/* ==========================================================================
+   Retro Color Schemes (Feature 4: Custom Desktop Themes)
+   ========================================================================== */
+
+/* 1. Windows 98 Classic (Teal & Silver) is default on :root */
+body.theme-win98 {
+  --color-bg: #008080;
+  --color-bg-subtle: #006666;
+  --color-surface: #C0C0C0;
+  --color-surface-card: #C0C0C0;
+  --color-win-gray: #C0C0C0;
+  --color-win-navy: #000080;
+  --color-win-navy-grad-end: #1084D0;
+  --gradient-navy: linear-gradient(90deg, #000080 0%, #1084D0 100%);
+  --gradient-titlebar: linear-gradient(90deg, #000080 0%, #1084D0 100%);
+}
+
+/* 2. Sakura Dream / Strawberry Milk (Soft Pastel Aesthetic) */
+body.theme-sakura {
+  --color-bg: #EBB6CE;
+  --color-bg-subtle: #D89CB6;
+  --color-surface: #FFF0F5;
+  --color-surface-card: #FFF0F5;
+  --color-surface-hover: #FFE4EC;
+  --color-surface-active: #F3CBD7;
+  --color-win-gray: #FFF0F5;
+  --color-win-light: #FFFFFF;
+  --color-win-midlight: #FFF8FA;
+  --color-win-dark: #D4A5B8;
+  --color-win-black: #5C1D38;
+  --color-win-navy: #C2396E;
+  --color-win-navy-grad-end: #E57399;
+  --gradient-navy: linear-gradient(90deg, #C2396E 0%, #E57399 100%);
+  --gradient-titlebar: linear-gradient(90deg, #C2396E 0%, #E57399 100%);
+  --gradient-arcade: linear-gradient(90deg, #C2396E 0%, #E57399 100%);
+  --gradient-cyber: linear-gradient(90deg, #C2396E 0%, #E57399 100%);
+  --color-link-blue: #9C1458;
+  --color-text-accent: #9C1458;
+  --color-border-focus: #C2396E;
+  --color-highlighter-yellow: #FFF0AA;
+}
+
+/* 3. Autumn Café & Library (Warm Mocha & Aged Paper) */
+body.theme-coffee {
+  --color-bg: #4A3525;
+  --color-bg-subtle: #3B281B;
+  --color-surface: #E8D8C4;
+  --color-surface-card: #E8D8C4;
+  --color-surface-hover: #F2E5D4;
+  --color-surface-active: #D9C3A9;
+  --color-win-gray: #E8D8C4;
+  --color-win-light: #FFF8EE;
+  --color-win-midlight: #F4E7D7;
+  --color-win-dark: #A58B74;
+  --color-win-black: #2C1810;
+  --color-win-navy: #5D3A1A;
+  --color-win-navy-grad-end: #8D5B4C;
+  --gradient-navy: linear-gradient(90deg, #5D3A1A 0%, #8D5B4C 100%);
+  --gradient-titlebar: linear-gradient(90deg, #5D3A1A 0%, #8D5B4C 100%);
+  --gradient-arcade: linear-gradient(90deg, #5D3A1A 0%, #8D5B4C 100%);
+  --gradient-cyber: linear-gradient(90deg, #5D3A1A 0%, #8D5B4C 100%);
+  --color-link-blue: #70380A;
+  --color-text-accent: #70380A;
+  --color-border-focus: #5D3A1A;
+  --color-highlighter-yellow: #F5E5C9;
+}
+
+/* 4. Midnight CRT 1999 (Synthwave / Indigo / Cyan) */
+body.theme-cyberpunk {
+  --color-bg: #0D0B1E;
+  --color-bg-subtle: #060410;
+  --color-surface: #1E1738;
+  --color-surface-card: #1E1738;
+  --color-surface-hover: #2B2150;
+  --color-surface-active: #140E26;
+  --color-win-gray: #1E1738;
+  --color-win-light: #3D316E;
+  --color-win-midlight: #2D2354;
+  --color-win-dark: #0D0820;
+  --color-win-black: #000000;
+  --color-surface-sunken: #120E24;
+  --color-paper-warm: #181330;
+  --color-ink: #E0E7FF;
+  --color-ink-dark: #FFFFFF;
+  --color-ink-light: #C7D2FE;
+  --color-ink-muted: #8E89B8;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #E0E7FF;
+  --color-text-muted: #8E89B8;
+  --color-win-navy: #3A0CA3;
+  --color-win-navy-grad-end: #7209B7;
+  --gradient-navy: linear-gradient(90deg, #3A0CA3 0%, #7209B7 100%);
+  --gradient-titlebar: linear-gradient(90deg, #3A0CA3 0%, #7209B7 100%);
+  --gradient-arcade: linear-gradient(90deg, #3A0CA3 0%, #7209B7 100%);
+  --gradient-cyber: linear-gradient(90deg, #3A0CA3 0%, #7209B7 100%);
+  --color-link-blue: #00F0FF;
+  --color-text-accent: #00F0FF;
+  --color-border-focus: #00F0FF;
+  --color-highlighter-yellow: #2A1F52;
+}
+

@@ -1,0 +1,473 @@
+/* ==========================================================================
+   Progress & Analytics Styles — Authentic Crunchy Retro Web / Win98 Edition
+   System Telemetry & Resource Monitor (C:\DIAG\MASTERY.SYS),
+   segmented progress gauges, tabular inspection logs, and Win98 security panel.
+   ========================================================================== */
+
+.progress-root {
+  padding: 12px 0 32px;
+  position: relative;
+}
+
+.progress-top-header {
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px groove #FFFFFF;
+}
+
+.progress-top-header .page-heading {
+  font-family: 'Times New Roman', Georgia, serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #000080;
+  margin: 4px 0 2px 0;
+}
+
+.progress-top-header .page-sub {
+  font-family: Tahoma, 'MS Sans Serif', sans-serif;
+  font-size: 12px;
+  color: #333333;
+  max-width: 760px;
+  line-height: 1.5;
+}
+
+/* ---------------------------------------------------------------------------
+   Top KPI Grid
+   --------------------------------------------------------------------------- */
+.progress-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+/* ---------------------------------------------------------------------------
+   Main 2-Column Analytics Layout
+   --------------------------------------------------------------------------- */
+.progress-main-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 16px;
+}
+
+.progress-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.analytics-card {
+  padding: 14px 16px !important;
+  background: #C0C0C0 !important;
+  border-top: 2px solid #FFFFFF !important;
+  border-left: 2px solid #FFFFFF !important;
+  border-right: 2px solid #000000 !important;
+  border-bottom: 2px solid #000000 !important;
+  box-shadow: 2px 2px 0 #000000;
+  border-radius: 0 !important;
+  position: relative;
+  overflow: visible;
+}
+
+/* ---------------------------------------------------------------------------
+   Subject Mastery Bars — Segmented Windows 98 Gauge
+   --------------------------------------------------------------------------- */
+.subject-bars-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.subject-bar-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px 10px;
+  background: #FFFFFF;
+  border-top: 1px solid #808080;
+  border-left: 1px solid #808080;
+  border-right: 1px solid #FFFFFF;
+  border-bottom: 1px solid #FFFFFF;
+}
+
+.subject-bar-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.subject-name {
+  font-family: Tahoma, 'MS Sans Serif', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: #000080;
+  text-transform: uppercase;
+}
+
+.subject-submeta {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 10px;
+  color: #555555;
+  margin-top: 1px;
+}
+
+.mastery-pct {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  color: #000080;
+}
+
+.progress-track {
+  height: 14px;
+  background: #808080;
+  border-top: 1px solid #404040;
+  border-left: 1px solid #404040;
+  border-right: 1px solid #FFFFFF;
+  border-bottom: 1px solid #FFFFFF;
+  overflow: hidden;
+  padding: 1px;
+  border-radius: 0;
+  position: relative;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 0;
+  background: repeating-linear-gradient(
+    90deg,
+    #000080 0px,
+    #000080 8px,
+    #C0C0C0 8px,
+    #C0C0C0 10px
+  ) !important;
+  transition: width 0.3s ease;
+}
+
+/* ---------------------------------------------------------------------------
+   Completed Study Sessions Log
+   --------------------------------------------------------------------------- */
+.completed-sessions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 10px;
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.completed-session-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px;
+  background: #FFFFFF;
+  border-top: 1px solid #808080;
+  border-left: 1px solid #808080;
+  border-right: 1px solid #FFFFFF;
+  border-bottom: 1px solid #FFFFFF;
+}
+
+.session-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.session-topic {
+  font-family: Tahoma, 'MS Sans Serif', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.session-date {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 10px;
+  color: #666666;
+}
+
+.session-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.session-duration {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 11px;
+  color: #000080;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* ---------------------------------------------------------------------------
+   Quiz History Table — High Score Archive
+   --------------------------------------------------------------------------- */
+.quiz-history-table {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 10px;
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.quiz-history-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px;
+  background: #FFFFFF;
+  border-top: 1px solid #808080;
+  border-left: 1px solid #808080;
+  border-right: 1px solid #FFFFFF;
+  border-bottom: 1px solid #FFFFFF;
+}
+
+.qh-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.qh-title {
+  font-family: Tahoma, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.qh-meta {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 10px;
+  color: #666666;
+  margin-top: 1px;
+}
+
+.qh-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.qh-score {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  color: #000080;
+}
+
+/* Insufficient Data State */
+.insufficient-data-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px 14px;
+  background: #DFDFDF;
+  border: 1px dashed #808080;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.insufficient-data-box h4 {
+  font-family: Tahoma, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #000080;
+  text-transform: uppercase;
+  margin: 4px 0 0 0;
+}
+
+.insufficient-data-box p {
+  font-family: Tahoma, sans-serif;
+  font-size: 11px;
+  color: #404040;
+  line-height: 1.4;
+  max-width: 420px;
+  margin: 0 0 6px 0;
+}
+
+/* ---------------------------------------------------------------------------
+   NVRAM / Local Storage Notice Footer Card
+   --------------------------------------------------------------------------- */
+.dashboard-privacy-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding: 12px 16px;
+  background: #C0C0C0;
+  border-top: 2px solid #FFFFFF;
+  border-left: 2px solid #FFFFFF;
+  border-right: 2px solid #000000;
+  border-bottom: 2px solid #000000;
+  box-shadow: 2px 2px 0 #000000;
+  border-radius: 0;
+}
+
+.privacy-card-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  max-width: 800px;
+}
+
+.privacy-icon-circle {
+  width: 36px;
+  height: 36px;
+  background: #DFDFDF;
+  border-top: 1px solid #808080;
+  border-left: 1px solid #808080;
+  border-right: 1px solid #FFFFFF;
+  border-bottom: 1px solid #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.privacy-card-title {
+  font-family: Tahoma, 'MS Sans Serif', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #000080;
+  text-transform: uppercase;
+  margin: 0 0 4px 0;
+}
+
+.privacy-card-desc {
+  font-family: Tahoma, sans-serif;
+  font-size: 11px;
+  color: #333333;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.privacy-card-actions {
+  flex-shrink: 0;
+  margin-left: 16px;
+}
+
+/* Modal styles */
+.clear-modal-content {
+  padding: 8px 0;
+}
+
+.clear-modal-warning {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.clear-warning-text {
+  font-family: Tahoma, sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  color: #800000;
+  margin-bottom: 6px;
+}
+
+.clear-warning-list {
+  font-family: Tahoma, sans-serif;
+  font-size: 11px;
+  color: #333333;
+  line-height: 1.5;
+  padding-left: 18px;
+  margin-bottom: 8px;
+}
+
+.clear-warning-list li {
+  margin-bottom: 2px;
+}
+
+.clear-warning-sub {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 11px;
+  color: #800000;
+  margin: 0;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints & Aspect Ratio Adaptations
+   ========================================================================== */
+
+/* 1. Ultrawide Monitors (21:9, 32:9) */
+@media (min-aspect-ratio: 21/9) {
+  .progress-kpi-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* 2. Tablet Transverse & Desktop Breakpoint */
+@media (max-width: 1024px) {
+  .progress-kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .progress-main-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+/* 3. Foldables Unfolded & Square Screens (4:3, 1:1, 5:4) */
+@media (min-aspect-ratio: 4/5) and (max-aspect-ratio: 5/4) and (max-width: 1200px) {
+  .progress-kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .progress-main-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 4. Mobile Breakpoint */
+@media (max-width: 640px) {
+  .progress-kpi-grid {
+    grid-template-columns: 1fr;
+  }
+  .completed-session-row,
+  .quiz-history-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+  .analytics-card {
+    padding: 10px 12px !important;
+  }
+  .dashboard-privacy-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .privacy-card-actions {
+    margin-left: 0;
+    width: 100%;
+  }
+  .privacy-card-actions button {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* 5. Narrow Portrait Mobile (Folded devices, <= 440px) */
+@media (max-width: 440px) {
+  .analytics-card {
+    padding: 8px 10px !important;
+  }
+}
+
+/* 6. Landscape Mobile / Short Viewport (< 550px height) */
+@media (max-height: 550px) {
+  .progress-root {
+    padding: 8px 0 16px;
+  }
+  .progress-kpi-grid {
+    margin-bottom: 10px;
+  }
+  .analytics-card {
+    padding: 8px 10px !important;
+  }
+}

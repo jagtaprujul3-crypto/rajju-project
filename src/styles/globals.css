@@ -1,0 +1,641 @@
+@import './tokens.css';
+
+/* ==========================================================================
+   CSS Reset & Base Foundations — Authentic Crunchy Retro Web (Late 90s - 2000s)
+   Classic Windows 98 / GeoCities / Web 1.0 Design System
+   ========================================================================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--color-ink);
+  background-color: var(--color-bg);
+  -webkit-font-smoothing: auto;
+  -moz-osx-font-smoothing: auto;
+  scroll-behavior: auto;
+  overflow-x: clip;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: clip;
+  background-color: var(--color-bg); /* Desktop Background Color */
+  color: var(--color-ink);
+  /* Classic Retro Dither Texture / Fine Desktop Grid */
+  background-image: 
+    radial-gradient(rgba(0, 0, 0, 0.25) 1px, transparent 1px),
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 4px 4px, 16px 16px, 16px 16px;
+  font-family: var(--font-body);
+}
+
+/* Optional CRT Scanlines Effect (Toggleable in navbar) */
+body.crt-active::after {
+  content: " ";
+  display: block;
+  position: fixed;
+  top: 0; left: 0; bottom: 0; right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.35) 50%);
+  background-size: 100% 3px;
+  z-index: 99999;
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+#root {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: clip;
+  width: 100%;
+}
+
+/* Fluid Media */
+img, svg, video, canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ==========================================================================
+   Typography Scale — Authentic Late 90s Typography
+   ========================================================================== */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--color-ink);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  overflow-wrap: break-word;
+}
+
+h1 {
+  font-size: clamp(1.6rem, 2.5vw + 0.8rem, 2.2rem);
+  font-weight: 800;
+  margin-bottom: var(--space-3);
+  color: #000080;
+}
+
+h2 {
+  font-size: clamp(1.3rem, 1.8vw + 0.6rem, 1.7rem);
+  font-weight: 700;
+  color: #000000;
+  border-bottom: 2px solid #808080;
+  padding-bottom: 4px;
+  margin-bottom: var(--space-3);
+}
+
+h3 {
+  font-size: clamp(1.1rem, 1.4vw + 0.4rem, 1.35rem);
+  font-weight: 700;
+  color: #000080;
+}
+
+h4 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #000000;
+}
+
+p, span, li, label {
+  overflow-wrap: break-word;
+}
+
+p {
+  color: var(--color-ink-light);
+  line-height: 1.55;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+}
+
+/* Classic Web 1.0 Hyperlinks */
+a {
+  color: var(--color-link-blue);
+  text-decoration: underline;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+a:visited {
+  color: var(--color-link-visited);
+}
+
+a:hover {
+  color: var(--color-link-hover);
+  text-decoration: underline;
+}
+
+/* Classic Selection Highlight */
+::selection {
+  background-color: #000080;
+  color: #FFFFFF;
+}
+
+/* ==========================================================================
+   Retro Layout Containers
+   ========================================================================== */
+.container {
+  width: 100%;
+  max-width: var(--layout-max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: max(var(--space-4), var(--safe-left));
+  padding-right: max(var(--space-4), var(--safe-right));
+}
+
+.container-narrow {
+  width: 100%;
+  max-width: var(--layout-narrow-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: max(var(--space-4), var(--safe-left));
+  padding-right: max(var(--space-4), var(--safe-right));
+}
+
+/* ==========================================================================
+   Classic Windows 98 Chassis & Beveled Window Panels
+   ========================================================================== */
+.card {
+  background: var(--color-surface);
+  border-top: 2px solid #FFFFFF;
+  border-left: 2px solid #FFFFFF;
+  border-right: 2px solid #000000;
+  border-bottom: 2px solid #000000;
+  box-shadow: inset 1px 1px #DFDFDF, inset -1px -1px #808080, 2px 2px 0px rgba(0, 0, 0, 0.4);
+  padding: var(--space-4);
+  position: relative;
+  color: var(--color-ink);
+  border-radius: 0px !important;
+}
+
+.card-interactive {
+  cursor: pointer;
+}
+
+.card-interactive:hover {
+  background-color: #D4D0C8;
+}
+
+.card-interactive:active {
+  border-top: 2px solid #000000;
+  border-left: 2px solid #000000;
+  border-right: 2px solid #FFFFFF;
+  border-bottom: 2px solid #FFFFFF;
+  box-shadow: inset 1px 1px #808080, inset -1px -1px #DFDFDF;
+  transform: translate(1px, 1px);
+}
+
+.card-elevated {
+  box-shadow: inset 1px 1px #DFDFDF, inset -1px -1px #808080, 4px 4px 0px #000000;
+}
+
+/* Classic Windows 98 Active Titlebar Card */
+.card-navy {
+  background: var(--color-surface);
+  border-top: 2px solid #FFFFFF;
+  border-left: 2px solid #FFFFFF;
+  border-right: 2px solid #000000;
+  border-bottom: 2px solid #000000;
+  box-shadow: inset 1px 1px #DFDFDF, inset -1px -1px #808080, 3px 3px 0px rgba(0, 0, 0, 0.5);
+  color: var(--color-ink);
+}
+
+.card-sticky {
+  background: #FFFFCC; /* Classic Sticky Note Yellow */
+  border: 1px solid #000000;
+  box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.3);
+  color: #000000;
+  border-radius: 0px;
+}
+
+/* Sunken Inset Document Card (Notepad Style) */
+.card-sunken {
+  background: #FFFFFF;
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-right: 2px solid #FFFFFF;
+  border-bottom: 2px solid #FFFFFF;
+  box-shadow: inset 1px 1px #000000, inset -1px -1px #DFDFDF;
+  padding: var(--space-4);
+}
+
+/* ==========================================================================
+   Classic Windows 98 3D Beveled Buttons
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-heading);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  padding: 0.5rem 1rem;
+  border-top: 2px solid #FFFFFF;
+  border-left: 2px solid #FFFFFF;
+  border-right: 2px solid #000000;
+  border-bottom: 2px solid #000000;
+  box-shadow: inset 1px 1px #DFDFDF, inset -1px -1px #808080;
+  cursor: pointer;
+  text-decoration: none !important;
+  white-space: nowrap;
+  background: var(--color-surface);
+  color: #000000;
+  position: relative;
+  user-select: none;
+  border-radius: 0px !important;
+}
+
+.btn:hover {
+  background-color: #D4D0C8;
+}
+
+.btn:active {
+  border-top: 2px solid #000000;
+  border-left: 2px solid #000000;
+  border-right: 2px solid #FFFFFF;
+  border-bottom: 2px solid #FFFFFF;
+  box-shadow: inset 1px 1px #808080, inset -1px -1px #DFDFDF;
+  transform: translate(1px, 1px);
+}
+
+.btn:focus-visible {
+  outline: 1px dotted #000000;
+  outline-offset: -4px;
+}
+
+.btn:disabled {
+  color: #808080;
+  text-shadow: 1px 1px 0px #FFFFFF;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Primary Button (Windows Navy / Highlighted) */
+.btn-primary {
+  background-color: #000080;
+  color: #FFFFFF !important;
+  border-top: 2px solid #4D4DFF;
+  border-left: 2px solid #4D4DFF;
+  border-right: 2px solid #000030;
+  border-bottom: 2px solid #000030;
+  box-shadow: inset 1px 1px #2B2BCC, inset -1px -1px #000055;
+}
+
+.btn-primary:hover {
+  background-color: #1084D0;
+}
+
+.btn-primary:active {
+  border-top: 2px solid #000030;
+  border-left: 2px solid #000030;
+  border-right: 2px solid #4D4DFF;
+  border-bottom: 2px solid #4D4DFF;
+}
+
+/* Accent Button (Burgundy / Warning Action) */
+.btn-accent {
+  background-color: #762F35;
+  color: #FFFFFF !important;
+  border-top: 2px solid #B05058;
+  border-left: 2px solid #B05058;
+  border-right: 2px solid #301014;
+  border-bottom: 2px solid #301014;
+  box-shadow: inset 1px 1px #903840, inset -1px -1px #401518;
+}
+
+.btn-accent:hover {
+  background-color: #8C3840;
+}
+
+.btn-secondary {
+  background-color: #C0C0C0;
+  color: #000000;
+}
+
+.btn-outline {
+  background-color: #FFFFFF;
+  color: #000080;
+  border: 2px solid #000080;
+  box-shadow: 1px 1px 0px #000000;
+}
+
+.btn-outline:hover {
+  background-color: #EBF5FF;
+}
+
+.card-navy .btn-outline,
+.pomodoro-station .btn-outline {
+  background-color: #FFFFFF !important;
+  color: #000080 !important;
+  border: 2px solid #000080 !important;
+}
+
+.btn-ghost {
+  background-color: transparent;
+  color: #000000;
+  border: 1px dashed #808080;
+  box-shadow: none;
+}
+
+.btn-ghost:hover {
+  background-color: #DFDFDF;
+}
+
+.btn-sm {
+  padding: 0.3rem 0.65rem;
+  font-size: 11px;
+}
+
+.btn-lg {
+  padding: 0.75rem 1.4rem;
+  font-size: 15px;
+}
+
+/* ==========================================================================
+   Classic Retro Badges & Stamps
+   ========================================================================== */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 0.2rem 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  border: 1px solid #808080;
+  background-color: #DFDFDF;
+  color: #000000;
+  line-height: 1.1;
+  border-radius: 0px !important;
+  box-shadow: 1px 1px 0px #000000;
+  text-transform: uppercase;
+}
+
+.badge-violet {
+  background-color: #E9D5FF;
+  color: #441470;
+  border-color: #551A8B;
+}
+
+.badge-navy {
+  background-color: #000080;
+  color: #FFFFFF;
+  border-color: #000040;
+}
+
+.badge-emerald {
+  background-color: #C2F0D5;
+  color: #006000;
+  border-color: #008000;
+}
+
+.badge-amber {
+  background-color: #FFE600;
+  color: #000000;
+  border-color: #806000;
+}
+
+.badge-coral {
+  background-color: #FFC2C6;
+  color: #990000;
+  border-color: #CC0000;
+}
+
+.badge-outline {
+  background-color: transparent;
+  color: #000000;
+  border-color: #808080;
+}
+
+.badge-pixel {
+  font-family: var(--font-pixel) !important;
+  font-size: 9px !important;
+  padding: 0.25rem 0.45rem;
+  border: 2px solid #000000;
+  background-color: #FFFF00;
+  color: #000000;
+}
+
+/* ==========================================================================
+   Classic Sunken 3D Form Inputs (Notepad / Windows Style)
+   ========================================================================== */
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  color: #000000;
+  background: #FFFFFF;
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-right: 2px solid #FFFFFF;
+  border-bottom: 2px solid #FFFFFF;
+  box-shadow: inset 1px 1px #000000, inset -1px -1px #DFDFDF;
+  border-radius: 0px !important;
+  padding: 0.5rem 0.65rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 1px dotted #000000;
+  background-color: #FFFFFA;
+}
+
+/* ==========================================================================
+   Retro Decorative Details & Window Titlebars
+   ========================================================================== */
+.window-titlebar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #000080 0%, #1084D0 100%);
+  color: #FFFFFF;
+  padding: 3px 6px;
+  font-family: 'Tahoma', 'Verdana', sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.02em;
+  margin-bottom: var(--space-3);
+  user-select: none;
+}
+
+.window-titlebar-inactive {
+  background: linear-gradient(90deg, #808080 0%, #B0B0B0 100%);
+}
+
+.window-controls {
+  display: flex;
+  gap: 2px;
+}
+
+.window-btn {
+  width: 16px;
+  height: 14px;
+  background: #C0C0C0;
+  border-top: 1px solid #FFFFFF;
+  border-left: 1px solid #FFFFFF;
+  border-right: 1px solid #000000;
+  border-bottom: 1px solid #000000;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  font-weight: bold;
+  color: #000000;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.window-btn:active {
+  border-top: 1px solid #000000;
+  border-left: 1px solid #000000;
+  border-right: 1px solid #FFFFFF;
+  border-bottom: 1px solid #FFFFFF;
+}
+
+/* Segmented Progress Bars (Windows 95/98 Chunk Style) */
+.win-progress-track {
+  height: 20px;
+  background: #FFFFFF;
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-right: 2px solid #FFFFFF;
+  border-bottom: 2px solid #FFFFFF;
+  box-shadow: inset 1px 1px #000000;
+  padding: 2px;
+  overflow: hidden;
+}
+
+.win-progress-chunk {
+  height: 100%;
+  background: #000080;
+  background-image: repeating-linear-gradient(
+    90deg,
+    #000080 0px,
+    #000080 8px,
+    #FFFFFF 8px,
+    #FFFFFF 10px
+  );
+}
+
+/* Classic 88x31 Vintage Web Badges */
+.retro-badge-88 {
+  width: 88px;
+  height: 31px;
+  border: 1px solid #000000;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-pixel);
+  font-size: 7px;
+  text-transform: uppercase;
+  text-decoration: none;
+  background-color: #000000;
+  color: #39FF14;
+  box-shadow: 1px 1px 0px #FFFFFF;
+}
+
+/* Retro ASCII / Divider lines */
+.retro-hr {
+  border: none;
+  border-top: 1px solid #808080;
+  border-bottom: 1px solid #FFFFFF;
+  margin: var(--space-4) 0;
+}
+
+/* ==========================================================================
+   Chunky Windows 98 Retro Scrollbars
+   ========================================================================== */
+::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+}
+
+::-webkit-scrollbar-track {
+  background: #E0E0E0;
+  background-image: radial-gradient(#C0C0C0 1px, transparent 1px);
+  background-size: 2px 2px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C0C0C0;
+  border-top: 2px solid #FFFFFF;
+  border-left: 2px solid #FFFFFF;
+  border-right: 2px solid #000000;
+  border-bottom: 2px solid #000000;
+  box-shadow: inset 1px 1px #DFDFDF, inset -1px -1px #808080;
+}
+
+::-webkit-scrollbar-thumb:active {
+  border-top: 2px solid #000000;
+  border-left: 2px solid #000000;
+  border-right: 2px solid #FFFFFF;
+  border-bottom: 2px solid #FFFFFF;
+}
+
+/* Grids */
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: var(--space-4);
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .grid-4, .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .grid-2, .grid-3, .grid-4 {
+    grid-template-columns: 1fr;
+  }
+  .container {
+    padding-left: var(--space-3);
+    padding-right: var(--space-3);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
